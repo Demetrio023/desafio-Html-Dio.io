@@ -2,9 +2,9 @@
 
 Este projeto demonstra o uso de todas as tags HTML solicitadas no desafio de projeto da Dio.io
 
-## 📋 Tags Implementadas
+## Tags Implementadas
 
-### Tags Obrigatórias ✅
+### Tags Obrigatórias 
 - `<h1>` até `<h6>` - Títulos hierárquicos
 - `<p>` - Parágrafos
 - `<mark>` - Texto destacado
@@ -21,12 +21,12 @@ Este projeto demonstra o uso de todas as tags HTML solicitadas no desafio de pro
 - `<sup>` - Texto sobrescrito
 - `<blockquote>` - Citações em bloco
 
-### Tags Sugeridas ✅
+### Tags Sugeridas 
 - `<font>` - Formatação de fonte (cor e tamanho)
 - `<del>` - Texto deletado/riscado
 - `<abbr>` - Abreviações com tooltip
 
-## 📁 Estrutura do Projeto
+##  Estrutura do Projeto
 
 ```
 pagina web/
@@ -35,20 +35,20 @@ pagina web/
 └── README.md       # Documentação do projeto
 ```
 
-## 🚀 Como executar
+##  Como executar
 
 1. Abra o arquivo `index.html` em qualquer navegador web
 2. O website será exibido com todas as tags funcionando
 3. Todas as funcionalidades são demonstradas na página
 
-## 🎨 Características
+##  Características
 
 - **Design Responsivo**: Adapta-se a diferentes tamanhos de tela
 - **Visual Moderno**: Cores gradientes e sombras sutis
 - **Organização Clara**: Seções bem definidas para cada tipo de tag
 - **Demonstração Completa**: Cada tag é explicada e demonstrada
 
-## 📖 Seções da Página
+##  Seções da Página
 
 1. **Títulos e Hierarquia**: Demonstra h1 até h6
 2. **Formatação de Texto**: Mostra formatações básicas e tags especiais
@@ -56,13 +56,13 @@ pagina web/
 4. **Links e Citações**: Links externos, internos e citações
 5. **Demonstração Completa**: Lista de verificação de todas as tags
 
-## 🎯 Objetivos Alcançados
+# Objetivos Alcançados
 
-- ✅ Utilização de todas as tags explicadas nas aulas
-- ✅ Implementação das tags sugeridas pesquisadas
-- ✅ Estrutura HTML bem organizada
-- ✅ Design visual atrativo
-- ✅ Demonstração prática de cada funcionalidade
+-  Utilização de todas as tags explicadas nas aulas
+-  Implementação das tags sugeridas pesquisadas
+-  Estrutura HTML bem organizada
+-  Design visual atrativo
+-  Demonstração prática de cada funcionalidade
 
 ---
 
